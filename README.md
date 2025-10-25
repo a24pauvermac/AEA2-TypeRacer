@@ -36,14 +36,6 @@ npm install
 npm run dev
 ```
 
-## Funcionalidades
-
-- ✅ Conexión multijugador con Socket.IO
-- ✅ Lobby con lista de jugadores en tiempo real
-- ✅ Juego de escritura con teclado visual
-- ✅ Validación de letras en tiempo real
-- ✅ Gestión centralizada de comunicaciones
-
 ## Tecnologías
 
 - **Frontend**: Vue.js 3, Vite
